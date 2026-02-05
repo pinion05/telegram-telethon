@@ -15,7 +15,7 @@ Comprehensive Telegram automation via Telethon API with Claude Code integration.
 
 ```bash
 # Clone the repository
-git clone https://github.com/pinion05/telegram-telethon.git
+git clone https://github.com/pinion05/telegram-telethon-skill.git
 cd telegram-telethon
 
 # Install dependencies
